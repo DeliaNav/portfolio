@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delia Méndez Navarro | Data Engineering, AI & Full-Stack</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="brand">
+        <span class="brand-badge">DN</span>
+        <span class="brand-name">Delia Méndez</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+        <a href="#experiencia" data-i18n="nav.exp">Trayectoria</a>
+        <a href="#stack" data-i18n="nav.stack">Stack Técnico</a>
+        <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+        <button id="lang-toggle" class="lang-btn" type="button" aria-label="Cambiar idioma">EN</button>
+        <a href="https://github.com/DeliaNav" target="_blank" rel="noopener" class="btn-outline">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="status-pill">
+          <span class="dot"></span>
+          <span data-i18n="hero.badge">Máster en Inteligencia Artificial y Big Data · DAW</span>
+        </div>
+        <h1 data-i18n="hero.title">Ingeniería de Datos, IA Aplicada y Desarrollo Full-Stack</h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">
+          Diseño pipelines analíticos reproducibles (Bronze/Silver/Gold), soluciones de procesamiento geoespacial y aplicaciones web completas con arquitecturas limpias y validación automatizada.
+        </p>
+        <div class="hero-actions">
+          <a href="#proyectos" class="btn-primary" data-i18n="hero.ctaPrimary">Explorar Proyectos</a>
+          <a href="https://github.com/DeliaNav" target="_blank" rel="noopener" class="btn-secondary" data-i18n="hero.ctaSecondary">Perfil de GitHub (@DeliaNav)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="projects.kicker">PORTFOLIO TÉCNICO</span>
+          <h2 data-i18n="projects.title">Proyectos Destacados</h2>
+          <p data-i18n="projects.subtitle">Selección de trabajos de ingeniería de datos, clustering geoespacial y desarrollo de software end-to-end.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Proyecto 1: Pokémon TCG Analytics -->
+          <article class="project-card featured">
+            <div class="card-top">
+              <span class="category-tag data" data-i18n="p1.tag">DATA ENGINEERING & OLAP</span>
+              <a href="https://github.com/DeliaNav/pokemon-tcg-etl-analytics" target="_blank" rel="noopener" class="repo-link" data-i18n="repo.code">Código en GitHub ↗</a>
+            </div>
+            <h3>Pokémon TCG Market Analytics</h3>
+            <p class="project-desc" data-i18n="p1.desc">
+              Pipeline ETL modular con arquitectura Medallion (Bronze, Silver y Gold) para analizar más de 15.300 cartas y 147 expansiones. Procesamiento OLAP con DuckDB, almacenamiento columnar en Parquet, dashboard ejecutivo en Streamlit y CI/CD con pytest en GitHub Actions.
+            </p>
+            <ul class="highlights">
+              <li data-i18n="p1.h1">Normalización de esquemas, detección estadística de anomalías y cálculo de spreads de liquidez.</li>
+              <li data-i18n="p1.h2">Consultas analíticas sub-segundo sobre DuckDB y exportación automatizada a Parquet.</li>
+            </ul>
+            <div class="tech-tags">
+              <span>Python</span>
+              <span>DuckDB</span>
+              <span>Parquet</span>
+              <span>Pandas</span>
+              <span>Plotly</span>
+              <span>Streamlit</span>
+              <span>Pytest</span>
+              <span>GitHub Actions</span>
+            </div>
+          </article>
+
+          <!-- Proyecto 2: NASA FIRMS -->
+          <article class="project-card featured">
+            <div class="card-top">
+              <span class="category-tag data" data-i18n="p2.tag">GEOSPATIAL & CLUSTERING</span>
+              <a href="https://github.com/DeliaNav/nasa-firms-wildfire-clustering" target="_blank" rel="noopener" class="repo-link" data-i18n="repo.code">Código en GitHub ↗</a>
+            </div>
+            <h3>NASA FIRMS Wildfire Clustering</h3>
+            <p class="project-desc" data-i18n="p2.desc">
+              Pipeline de ingestión geoespacial y detección de focos activos de incendios a partir de telemetría satelital de la NASA (FIRMS API), aplicando clustering espacial DBSCAN y persistencia documental en MongoDB contenedorizado.
+            </p>
+            <ul class="highlights">
+              <li data-i18n="p2.h1">Agrupación espacial basada en densidad (DBSCAN) para aislar focos críticos y ruido térmico.</li>
+              <li data-i18n="p2.h2">Visualización cartográfica interactiva con mapas de calor y despliegue reproducible con Docker.</li>
+            </ul>
+            <div class="tech-tags">
+              <span>Python</span>
+              <span>NASA FIRMS API</span>
+              <span>DBSCAN</span>
+              <span>Scikit-learn</span>
+              <span>MongoDB</span>
+              <span>Docker</span>
+              <span>Streamlit</span>
+            </div>
+          </article>
+
+          <!-- Proyecto 3: Shinny Hunt (TFC) -->
+          <article class="project-card">
+            <div class="card-top">
+              <span class="category-tag web" data-i18n="p3.tag">FULL-STACK & E-COMMERCE (TFC)</span>
+              <a href="https://github.com/DeliaNav/ShinyHunt.git" target="_blank" rel="noopener" class="repo-link" data-i18n="repo.view">Ver en GitHub ↗</a>
+            </div>
+            <h3 data-i18n="p3.title">Shinny Hunt — Marketplace TCG</h3>
+            <p class="project-desc" data-i18n="p3.desc">
+              Plataforma web full-stack de compraventa e intercambio P2P de cartas coleccionables desarrollada bajo arquitectura MVC propia en PHP y MySQL, con pasarela de pagos Stripe, mensajería interna y consumo en tiempo real de la API externa TCGdex.
+            </p>
+            <ul class="highlights">
+              <li data-i18n="p3.h1">Router personalizado, autenticación segura con sesiones, control de stock y gestión de colecciones/wishlists vía AJAX.</li>
+              <li data-i18n="p3.h2">Integración cifrada con Stripe SDK para pagos y actualización automática del saldo del vendedor.</li>
+            </ul>
+            <div class="tech-tags">
+              <span>PHP 8 (MVC)</span>
+              <span>MySQL</span>
+              <span>JavaScript / AJAX</span>
+              <span>Stripe SDK</span>
+              <span>TCGdex REST API</span>
+              <span>HTML5 & CSS3</span>
+            </div>
+          </article>
+
+          <!-- Proyecto 4: Voice Recorder -->
+          <article class="project-card">
+            <div class="card-top">
+              <span class="category-tag app" data-i18n="p4.tag">DESKTOP & SPEECH-TO-TEXT</span>
+              <a href="https://github.com/DeliaNav/Voice-Recorder.git" target="_blank" rel="noopener" class="repo-link" data-i18n="repo.view">Ver en GitHub ↗</a>
+            </div>
+            <h3>Voice-Recorder & Transcriber</h3>
+            <p class="project-desc" data-i18n="p4.desc">
+              Aplicación de escritorio en Python para captura de audio en segundo plano mediante hilos concurrentes y transcripción automática de voz a texto en español, exportando las tomas en formato WAV estéreo a 44.1 kHz.
+            </p>
+            <ul class="highlights">
+              <li data-i18n="p4.h1">Arquitectura multihilo (threading) para grabar sin bloquear la interfaz gráfica en Tkinter.</li>
+              <li data-i18n="p4.h2">Integración con sounddevice y SpeechRecognition (es-ES) con modal de resultados.</li>
+            </ul>
+            <div class="tech-tags">
+              <span>Python</span>
+              <span>Threading</span>
+              <span>SpeechRecognition</span>
+              <span>SoundDevice</span>
+              <span>NumPy</span>
+              <span>Tkinter</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAYECTORIA / EXPERIENCIA Y FORMACIÓN -->
+    <section id="experiencia" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="exp.kicker">TRAYECTORIA</span>
+          <h2 data-i18n="exp.title">Experiencia y Formación</h2>
+          <p data-i18n="exp.subtitle">Evolución académica y técnica desde el desarrollo web full-stack hacia la ingeniería de datos y la inteligencia artificial.</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Hito 1: Máster -->
+          <div class="timeline-item">
+            <div class="timeline-dot active"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 data-i18n="exp.m1.role">Máster en Inteligencia Artificial y Big Data</h3>
+                <span class="timeline-date" data-i18n="exp.m1.date">2026 — Actualidad</span>
+              </div>
+              <p class="timeline-org" data-i18n="exp.m1.org">Especialización en Datos, Cloud y Modelos Generativos</p>
+              <p class="timeline-desc" data-i18n="exp.m1.desc">
+                Diseño de arquitecturas ETL/ELT (Medallion), procesamiento analítico con DuckDB y Parquet, clustering geoespacial, automatización de flujos y despliegue de soluciones de IA aplicada.
+              </p>
+            </div>
+          </div>
+
+          <!-- Hito 2: Prácticas / Experiencia DAW (ajusta empresa y fechas reales) -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 data-i18n="exp.m2.role">Desarrolladora Web Full-Stack (Prácticas FCT)</h3>
+                <span class="timeline-date" data-i18n="exp.m2.date">2026</span>
+              </div>
+              <p class="timeline-org" data-i18n="exp.m2.org">Entorno Empresarial · Desarrollo & Bases de Datos</p>
+              <p class="timeline-desc" data-i18n="exp.m2.desc">
+                Desarrollo y mantenimiento de aplicaciones web, integración de APIs REST, gestión de bases de datos relacionales y control de versiones colaborativo con Git.
+              </p>
+            </div>
+          </div>
+
+          <!-- Hito 3: Grado Superior DAW -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 data-i18n="exp.m3.role">CFGS en Desarrollo de Aplicaciones Web (DAW)</h3>
+                <span class="timeline-date" data-i18n="exp.m3.date">2024 — 2026</span>
+              </div>
+              <p class="timeline-org">I.E.S. Laguna de Joatzel</p>
+              <p class="timeline-desc" data-i18n="exp.m3.desc">
+                Arquitecturas cliente-servidor (Java/Spring Boot, PHP MVC, Angular, TypeScript), diseño de bases de datos SQL/NoSQL y desarrollo del TFC «Shinny Hunt» con integración de Stripe y APIs externas.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK TÉCNICO -->
+    <section id="stack" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="stack.kicker">COMPETENCIAS</span>
+          <h2 data-i18n="stack.title">Stack Tecnológico</h2>
+          <p data-i18n="stack.subtitle">Combinación de herramientas de ingeniería de datos, desarrollo backend/web y automatización.</p>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-box">
+            <h4 data-i18n="stack.c1">Data Engineering & IA</h4>
+            <div class="tech-tags">
+              <span>Python</span>
+              <span>DuckDB</span>
+              <span>Parquet</span>
+              <span>Pandas</span>
+              <span>NumPy</span>
+              <span>Scikit-learn</span>
+              <span>Plotly</span>
+              <span>Streamlit</span>
+              <span>LLMs & Prompting</span>
+            </div>
+          </div>
+
+          <div class="stack-box">
+            <h4 data-i18n="stack.c2">Backend & Desarrollo Web</h4>
+            <div class="tech-tags">
+              <span>Java</span>
+              <span>Spring Boot</span>
+              <span>TypeScript</span>
+              <span>JavaScript</span>
+              <span>Angular</span>
+              <span>PHP</span>
+              <span>REST APIs</span>
+              <span>HTML5 & CSS3</span>
+            </div>
+          </div>
+
+          <div class="stack-box">
+            <h4 data-i18n="stack.c3">Bases de Datos, Cloud & DevOps</h4>
+            <div class="tech-tags">
+              <span>PostgreSQL</span>
+              <span>MySQL</span>
+              <span>MongoDB</span>
+              <span>AWS</span>
+              <span>Docker</span>
+              <span>Git</span>
+              <span>GitHub Actions</span>
+              <span>Pytest</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="section">
+      <div class="container about-box">
+        <div>
+          <span class="section-kicker" data-i18n="about.kicker">PERFIL</span>
+          <h2 data-i18n="about.title">Sobre mí</h2>
+          <p data-i18n="about.p1">
+            Soy Delia Méndez Navarro, graduada en Desarrollo de Aplicaciones Web (DAW) y actualmente estudiante del Máster en Inteligencia Artificial y Big Data.
+          </p>
+          <p data-i18n="about.p2">
+            Mi formación combina el desarrollo full-stack y el diseño de bases de datos relacionales/NoSQL con la construcción de pipelines analíticos modernos, validación automatizada y modelos de aprendizaje automático listos para producción.
+          </p>
+        </div>
+        <div class="contact-card">
+          <h4 data-i18n="contact.title">Contacto y Enlaces</h4>
+          <p data-i18n="contact.desc">Disponible para oportunidades y colaboraciones en Ingeniería de Datos, IA y Desarrollo Software.</p>
+          <div class="contact-links">
+            <a href="https://github.com/DeliaNav" target="_blank" rel="noopener" class="btn-primary full">GitHub · @DeliaNav</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-badge">DN</span>
+          <span class="brand-name">Delia Méndez Navarro</span>
+        </div>
+        <p class="footer-tagline" data-i18n="footer.tagline">
+          Ingeniería de Datos, IA Aplicada y Desarrollo Full-Stack. Disponible para oportunidades y colaboraciones.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4 data-i18n="footer.linksTitle">Contacto y Redes</h4>
+        <ul>
+          <li>
+            <a href="https://github.com/DeliaNav" target="_blank" rel="noopener">
+              GitHub · @DeliaNav ↗
+            </a>
+          </li>
+          <li>
+            <!-- Sustituye por la URL real de tu perfil de LinkedIn -->
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener">
+              LinkedIn · Delia Méndez Navarro ↗
+            </a>
+          </li>
+          <li>
+            <!-- Sustituye por tu correo real -->
+            <a href="mailto:tu.correo@ejemplo.com">
+              tu.correo@ejemplo.com
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span data-i18n="footer.copy">© 2026 Delia Méndez Navarro · Construido con HTML5 & CSS3</span>
+      <span class="mono">github.com/DeliaNav</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
